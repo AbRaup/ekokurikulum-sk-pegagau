@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="108" fill="#0f294a" />
+  <rect x="24" y="24" width="464" height="464" rx="90" fill="none" stroke="#f59e0b" stroke-width="18" />
+  <text x="256" y="245" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="136" fill="#f59e0b">SKP</text>
+  <text x="256" y="330" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="44" fill="#ffffff">e-KOKO</text>
+  <text x="256" y="388" text-anchor="middle" font-family="Arial,sans-serif" font-weight="600" font-size="30" fill="#fde68a">SK PEGAGAU</text>
+</svg>
+
+
