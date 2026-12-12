@@ -1,0 +1,2 @@
+# ekokurikulum-sk-pegagau
+SAJA
